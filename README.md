@@ -65,6 +65,6 @@ Stack: Next.js, TypeScript, Tailwind CSS, Formspree, Jest
 - Partenaires Particuliers, web developer intern (February – March 2023): redesign of the company website
 - Transgourmet France, web developer intern (June – July 2022): first JavaScript scripts
 
-[summonerfinder-demo]: https://res.cloudinary.com/da72rixci/video/upload/f_auto,q_auto/v1798308455/summonerfinder-demo_lkkrt9.mp4
-[kollek-demo]: https://res.cloudinary.com/da72rixci/video/upload/f_auto,q_auto/v1797865655/kollek-demo_kpjzio.mp4
-[unimap-demo]: https://res.cloudinary.com/da72rixci/video/upload/f_auto,q_auto/v1797872917/unimap-demo_c7fn3c.mp4
+[summonerfinder-demo]: https://res.cloudinary.com/da72rixci/video/upload/f_auto,q_auto/v1798318272/summonerfinder-demo-en_scwb0g.mp4
+[kollek-demo]: https://res.cloudinary.com/da72rixci/video/upload/f_auto,q_auto/v1798318194/kollek-demo-en_desbf4.mp4
+[unimap-demo]: https://res.cloudinary.com/da72rixci/video/upload/f_auto,q_auto/v1798318236/unimap-demo-en_aecy07.mp4

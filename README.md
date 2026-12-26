@@ -6,9 +6,9 @@ I build with MongoDB, Express, React and Node.js. For mobile, I use React Native
 
 <img src="icons/main-stack.svg" width="212" alt="MongoDB, Express, React and Node.js logos">
 
-## Projects
+## 🚀 Projects
 
-### SummonerFinder.gg (2026)
+### 🎮 SummonerFinder.gg (2026)
 
 Private web app to follow League of Legends player profiles. Access is by invitation, with a Discord account.
 
@@ -21,7 +21,7 @@ Stack: Next.js, TypeScript, Tailwind CSS, Auth.js, Express, MongoDB, Zod, Jest
 
 [Demo video][summonerfinder-demo] · [Frontend code](https://github.com/MatteoPiselli/leagueoflegends-api-frontend) · [Backend code](https://github.com/MatteoPiselli/leagueoflegends-api-backend) · [Site, by invitation](https://leagueoflegends-api-frontend.vercel.app/)
 
-### Kollek (2026)
+### 📚 Kollek (2026)
 
 Mobile app to manage a manga collection. The code is private.
 
@@ -33,7 +33,7 @@ Stack: React Native, Expo, TypeScript, NativeWind, Express, MongoDB, Vitest
 
 [Demo video][kollek-demo]
 
-### Unimap+ (2025)
+### ♿ Unimap+ (2025)
 
 Collaborative mobile app about the accessibility of public places. Agile project by a team of four developers.
 
@@ -44,7 +44,7 @@ Stack: React Native, Expo, Redux, Express, MongoDB, Google Maps API
 
 [Demo video][unimap-demo] · [Frontend code](https://github.com/Myl-W/Unimap-frontend) · [Backend code](https://github.com/Myl-W/Unimap-backend)
 
-### Portfolio (2025)
+### 🌐 Portfolio (2025)
 
 My website, with a light and a dark theme.
 
@@ -52,7 +52,7 @@ Stack: Next.js, TypeScript, Tailwind CSS, Formspree, Jest
 
 [Site](https://matteopiselli.dev) · [Code](https://github.com/MatteoPiselli/portfolio)
 
-## Tech stack
+## 🛠️ Tech stack
 
 | Layer | Tools |
 |---|---|
@@ -60,7 +60,7 @@ Stack: Next.js, TypeScript, Tailwind CSS, Formspree, Jest
 | Server and data | <img src="icons/server.svg" width="114" alt=""><br>Node.js, Express, MongoDB, Zod |
 | Testing and tooling | <img src="icons/tooling.svg" width="232" alt=""><br>Jest, Supertest, GitHub Actions, Git/GitHub, Vercel, Figma, Claude Code |
 
-## Experience
+## 💼 Experience
 
 - Partenaires Particuliers, web developer intern (February – March 2023): redesign of the company website
 - Transgourmet France, web developer intern (June – July 2022): first JavaScript scripts

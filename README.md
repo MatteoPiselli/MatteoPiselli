@@ -4,7 +4,7 @@ Full stack web and mobile developer, based in Paris.
 
 I build with MongoDB, Express, React and Node.js. For mobile, I use React Native and Expo.
 
-<img src="icons/main-stack.svg" width="212" alt="MongoDB, Express, React and Node.js logos">
+<img src="icons/main-stack.svg" width="180" alt="MongoDB, Express, React and Node.js logos">
 
 ## 🚀 Projects
 

@@ -4,6 +4,8 @@ Full stack web and mobile developer, based in Paris.
 
 I build with MongoDB, Express, React and Node.js. For mobile, I use React Native and Expo.
 
+<img src="icons/main-stack.svg" width="212" alt="MongoDB, Express, React and Node.js logos">
+
 ## Projects
 
 ### SummonerFinder.gg (2026)
@@ -54,9 +56,9 @@ Stack: Next.js, TypeScript, Tailwind CSS, Formspree, Jest
 
 | Layer | Tools |
 |---|---|
-| Interface | React, Next.js, TypeScript, Tailwind CSS, React Native, Expo |
-| Server and data | Node.js, Express, MongoDB, Zod |
-| Testing and tooling | Jest, Supertest, GitHub Actions, Git/GitHub, Vercel, Figma, Claude Code |
+| Interface | <img src="icons/interface.svg" width="153" alt=""><br>React, Next.js, TypeScript, Tailwind CSS, React Native, Expo |
+| Server and data | <img src="icons/server.svg" width="114" alt=""><br>Node.js, Express, MongoDB, Zod |
+| Testing and tooling | <img src="icons/tooling.svg" width="232" alt=""><br>Jest, Supertest, GitHub Actions, Git/GitHub, Vercel, Figma, Claude Code |
 
 ## Experience
 

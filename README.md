@@ -60,11 +60,6 @@ Stack: Next.js, TypeScript, Tailwind CSS, Formspree, Jest
 | Server and data | <img src="icons/server.svg" width="114" alt=""><br>Node.js, Express, MongoDB, Zod |
 | Testing and tooling | <img src="icons/tooling.svg" width="232" alt=""><br>Jest, Supertest, GitHub Actions, Git/GitHub, Vercel, Figma, Claude Code |
 
-## 💼 Experience
-
-- Partenaires Particuliers, web developer intern (February – March 2023): redesign of the company website
-- Transgourmet France, web developer intern (June – July 2022): first JavaScript scripts
-
 [summonerfinder-demo]: https://res.cloudinary.com/da72rixci/video/upload/f_auto,q_auto/v1798318272/summonerfinder-demo-en_scwb0g.mp4
 [kollek-demo]: https://res.cloudinary.com/da72rixci/video/upload/f_auto,q_auto/v1798318194/kollek-demo-en_desbf4.mp4
 [unimap-demo]: https://res.cloudinary.com/da72rixci/video/upload/f_auto,q_auto/v1798318236/unimap-demo-en_aecy07.mp4
